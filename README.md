@@ -111,7 +111,7 @@ The notebook was written for Google Colab with data stored in Google Drive.
    ```
 5. Open `notebooks/Main_Pipeline.ipynb` in Colab and run all cells.
 
-The dataset was provided by TikTok to TechJam 2025 participants.
+Its photos and 1,100 of its 1,585 reviews come from the public Kaggle dataset [Google Maps Restaurant Reviews](https://www.kaggle.com/datasets/denizbilginn/google-maps-restaurant-reviews) by Deniz Bilgin. The dataset is published under the [Open Database License](https://opendatacommons.org/licenses/odbl/), and the texts and photos belong to their authors. The other 485 reviews have no restaurant, author or photo.
 
 ## Team
 
